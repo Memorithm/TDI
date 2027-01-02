@@ -42,7 +42,7 @@ jobs:
           ref: ccdcb99a4573dbefb944af0df713101b100b5f78
           persist-credentials: false
           path: integration-hub
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31
         with:
           toolchain: 1.89.0
       - name: Build the pinned controller in its own Cargo context
